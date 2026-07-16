@@ -1,0 +1,2 @@
+# SIGED-certificado-primaria-autenticacion-LERJ790728HCLNDS07
+LERJ790728HCLNDS07
